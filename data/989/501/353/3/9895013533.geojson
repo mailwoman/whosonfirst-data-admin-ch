@@ -9,6 +9,19 @@
     "geom:bbox":"6.85813,47.1669,6.85813,47.1669",
     "geom:latitude":47.1669,
     "geom:longitude":6.85813,
+    "gn:admin1_code":"JU",
+    "gn:admin2_code":"2602",
+    "gn:asciiname":"Biaufond",
+    "gn:country_code":"CH",
+    "gn:dem":615,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9253241,
+    "gn:latitude":47.1669,
+    "gn:longitude":6.85813,
+    "gn:modification_date":"2014-07-23",
+    "gn:name":"Biaufond",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568403 (Les Bois), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9253241: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9253241"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013533,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Biaufond",
     "wof:parent_id":404568403,
     "wof:placetype":"locality",

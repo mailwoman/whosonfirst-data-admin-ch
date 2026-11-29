@@ -9,6 +9,19 @@
     "geom:bbox":"8.94407,46.44416,8.94407,46.44416",
     "geom:latitude":46.44416,
     "geom:longitude":8.94407,
+    "gn:admin1_code":"TI",
+    "gn:admin2_code":"2102",
+    "gn:asciiname":"Roccabella",
+    "gn:country_code":"CH",
+    "gn:dem":503,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11219245,
+    "gn:latitude":46.44416,
+    "gn:longitude":8.94407,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Roccabella",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567903 (Acquarossa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11219245: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11219245"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013567,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Roccabella",
     "wof:parent_id":404567903,
     "wof:placetype":"locality",

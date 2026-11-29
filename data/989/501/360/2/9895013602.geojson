@@ -9,6 +9,19 @@
     "geom:bbox":"8.35511,47.03654,8.35511,47.03654",
     "geom:latitude":47.03654,
     "geom:longitude":8.35511,
+    "gn:admin1_code":"LU",
+    "gn:admin2_code":"312",
+    "gn:asciiname":"Rippertschwand",
+    "gn:country_code":"CH",
+    "gn:dem":472,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11590148,
+    "gn:latitude":47.03654,
+    "gn:longitude":8.35511,
+    "gn:modification_date":"2017-07-27",
+    "gn:name":"Rippertschwand",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328355 (Meggen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11590148: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11590148"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013602,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Rippertschwand",
     "wof:parent_id":404328355,
     "wof:placetype":"locality",

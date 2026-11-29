@@ -9,6 +9,19 @@
     "geom:bbox":"8.19217,46.71741,8.19217,46.71741",
     "geom:latitude":46.71741,
     "geom:longitude":8.19217,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"250",
+    "gn:asciiname":"Schattenalb",
+    "gn:country_code":"CH",
+    "gn:dem":658,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13607899,
+    "gn:latitude":46.71741,
+    "gn:longitude":8.19217,
+    "gn:modification_date":"2026-03-27",
+    "gn:name":"Schattenalb",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568245 (Schattenhalb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13607899: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13607899"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013675,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Schattenalb",
     "wof:parent_id":404568245,
     "wof:placetype":"locality",

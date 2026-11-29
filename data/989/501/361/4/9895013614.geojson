@@ -9,6 +9,19 @@
     "geom:bbox":"8.1585,47.42058,8.1585,47.42058",
     "geom:latitude":47.42058,
     "geom:longitude":8.1585,
+    "gn:admin1_code":"AG",
+    "gn:admin2_code":"1904",
+    "gn:asciiname":"Au",
+    "gn:country_code":"CH",
+    "gn:dem":351,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11679968,
+    "gn:latitude":47.42058,
+    "gn:longitude":8.1585,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Au",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404571183 (Veltheim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11679968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11679968"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013614,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Au",
     "wof:parent_id":404571183,
     "wof:placetype":"locality",

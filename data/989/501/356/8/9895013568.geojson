@@ -9,6 +9,18 @@
     "geom:bbox":"7.26349,46.48356,7.26349,46.48356",
     "geom:latitude":46.48356,
     "geom:longitude":7.26349,
+    "gn:admin1_code":"FR",
+    "gn:asciiname":"Rueebeldorf",
+    "gn:country_code":"CH",
+    "gn:dem":1036,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11438184,
+    "gn:latitude":46.48356,
+    "gn:longitude":7.26349,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"R\u00fcebeldorf",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567771 (Saanen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11438184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11438184"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895013568,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"R\u00fcebeldorf",
     "wof:parent_id":404567771,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"9.64416,47.42534,9.64416,47.42534",
     "geom:latitude":47.42534,
     "geom:longitude":9.64416,
+    "gn:admin1_code":"SG",
+    "gn:admin2_code":"1723",
+    "gn:asciiname":"Oberfahr",
+    "gn:country_code":"CH",
+    "gn:dem":405,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11769545,
+    "gn:latitude":47.42534,
+    "gn:longitude":9.64416,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Oberfahr",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404571399 (Au), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11769545: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11769545"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013645,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Oberfahr",
     "wof:parent_id":404571399,
     "wof:placetype":"locality",

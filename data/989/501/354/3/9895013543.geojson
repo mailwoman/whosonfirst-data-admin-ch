@@ -9,6 +9,19 @@
     "geom:bbox":"6.18548,46.41334,6.18548,46.41334",
     "geom:latitude":46.41334,
     "geom:longitude":6.18548,
+    "gn:admin1_code":"VD",
+    "gn:admin2_code":"2228",
+    "gn:asciiname":"Le Mondau",
+    "gn:country_code":"CH",
+    "gn:dem":542,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11215524,
+    "gn:latitude":46.41334,
+    "gn:longitude":6.18548,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Le Mondau",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569189 (Gingins), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11215524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11215524"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013543,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Le Mondau",
     "wof:parent_id":404569189,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"7.39591,46.60872,7.39591,46.60872",
     "geom:latitude":46.60872,
     "geom:longitude":7.39591,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"248",
+    "gn:asciiname":"Moosfang",
+    "gn:country_code":"CH",
+    "gn:dem":1261,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11487850,
+    "gn:latitude":46.60872,
+    "gn:longitude":7.39591,
+    "gn:modification_date":"2017-07-27",
+    "gn:name":"Moosfang",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567843 (Boltigen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11487850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11487850"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013589,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Moosfang",
     "wof:parent_id":404567843,
     "wof:placetype":"locality",

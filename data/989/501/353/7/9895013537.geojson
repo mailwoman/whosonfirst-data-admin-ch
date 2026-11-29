@@ -9,6 +9,19 @@
     "geom:bbox":"6.21037,46.40229,6.21037,46.40229",
     "geom:latitude":46.40229,
     "geom:longitude":6.21037,
+    "gn:admin1_code":"VD",
+    "gn:admin2_code":"2228",
+    "gn:asciiname":"L'Asse",
+    "gn:country_code":"CH",
+    "gn:dem":470,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11048497,
+    "gn:latitude":46.40229,
+    "gn:longitude":6.21037,
+    "gn:modification_date":"2016-01-14",
+    "gn:name":"L'Asse",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404570647 (Nyon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11048497: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11048497"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013537,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"L'Asse",
     "wof:parent_id":404570647,
     "wof:placetype":"locality",

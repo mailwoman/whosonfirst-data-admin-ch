@@ -9,6 +9,19 @@
     "geom:bbox":"7.34425,46.23856,7.34425,46.23856",
     "geom:latitude":46.23856,
     "geom:longitude":7.34425,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2312",
+    "gn:asciiname":"Diolly",
+    "gn:country_code":"CH",
+    "gn:dem":710,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11217183,
+    "gn:latitude":46.23856,
+    "gn:longitude":7.34425,
+    "gn:modification_date":"2018-01-10",
+    "gn:name":"Diolly",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567871 (Savi\u00e8se), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11217183: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11217183"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013552,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Diolly",
     "wof:parent_id":404567871,
     "wof:placetype":"locality",

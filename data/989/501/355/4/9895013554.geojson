@@ -9,6 +9,19 @@
     "geom:bbox":"6.08489,46.19908,6.08489,46.19908",
     "geom:latitude":46.19908,
     "geom:longitude":6.08489,
+    "gn:admin1_code":"GE",
+    "gn:admin2_code":"2500",
+    "gn:asciiname":"Loex",
+    "gn:country_code":"CH",
+    "gn:dem":409,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11217660,
+    "gn:latitude":46.19908,
+    "gn:longitude":6.08489,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Lo\u00ebx",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328367 (Bernex), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11217660: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11217660"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013554,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Lo\u00ebx",
     "wof:parent_id":404328367,
     "wof:placetype":"locality",

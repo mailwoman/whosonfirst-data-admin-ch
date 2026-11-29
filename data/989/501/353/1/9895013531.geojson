@@ -9,6 +9,19 @@
     "geom:bbox":"8.27511,47.06135,8.27511,47.06135",
     "geom:latitude":47.06135,
     "geom:longitude":8.27511,
+    "gn:admin1_code":"LU",
+    "gn:admin2_code":"311",
+    "gn:asciiname":"Reussbuehl",
+    "gn:country_code":"CH",
+    "gn:dem":471,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8469182,
+    "gn:latitude":47.06135,
+    "gn:longitude":8.27511,
+    "gn:modification_date":"2014-04-04",
+    "gn:name":"Reussb\u00fchl",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328203 (Luzern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8469182: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8469182"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013531,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Reussb\u00fchl",
     "wof:parent_id":404328203,
     "wof:placetype":"locality",

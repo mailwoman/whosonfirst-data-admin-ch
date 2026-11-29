@@ -9,7 +9,20 @@
     "geom:bbox":"8.91537,47.43381,8.91537,47.43381",
     "geom:latitude":47.43381,
     "geom:longitude":8.91537,
+    "gn:admin1_code":"ZH",
+    "gn:admin2_code":"110",
+    "gn:asciiname":"Schuerli",
+    "gn:country_code":"CH",
+    "gn:dem":760,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6295008,
+    "gn:latitude":47.43381,
+    "gn:longitude":8.91537,
+    "gn:modification_date":"2006-10-05",
+    "gn:name":"Sch\u00fcrli",
     "gn:population":6,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568377 (Turbenthal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6295008: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6295008"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013528,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Sch\u00fcrli",
     "wof:parent_id":404568377,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"7.6563,46.56882,7.6563,46.56882",
     "geom:latitude":46.56882,
     "geom:longitude":7.6563,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"249",
+    "gn:asciiname":"Achere",
+    "gn:country_code":"CH",
+    "gn:dem":797,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11465315,
+    "gn:latitude":46.56882,
+    "gn:longitude":7.6563,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Achere",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567867 (Frutigen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11465315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11465315"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013569,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Achere",
     "wof:parent_id":404567867,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"7.11647,46.69093,7.11647,46.69093",
     "geom:latitude":46.69093,
     "geom:longitude":7.11647,
+    "gn:admin1_code":"FR",
+    "gn:admin2_code":"1003",
+    "gn:asciiname":"Sur Momont",
+    "gn:country_code":"CH",
+    "gn:dem":733,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11540149,
+    "gn:latitude":46.69093,
+    "gn:longitude":7.11647,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Sur Momont",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404571079 (Pont-la-Ville), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11540149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11540149"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013592,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Sur Momont",
     "wof:parent_id":404571079,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"8.01507,47.37519,8.01507,47.37519",
     "geom:latitude":47.37519,
     "geom:longitude":8.01507,
+    "gn:admin1_code":"SO",
+    "gn:admin2_code":"1108",
+    "gn:asciiname":"Riedbrunnen",
+    "gn:country_code":"CH",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11766747,
+    "gn:latitude":47.37519,
+    "gn:longitude":8.01507,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Riedbrunnen",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328773 (Sch\u00f6nenwerd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11766747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11766747"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013644,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Riedbrunnen",
     "wof:parent_id":404328773,
     "wof:placetype":"locality",

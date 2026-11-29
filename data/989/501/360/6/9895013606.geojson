@@ -9,6 +9,19 @@
     "geom:bbox":"9.12676,47.56918,9.12676,47.56918",
     "geom:latitude":47.56918,
     "geom:longitude":9.12676,
+    "gn:admin1_code":"TG",
+    "gn:admin2_code":"2015",
+    "gn:asciiname":"Burg",
+    "gn:country_code":"CH",
+    "gn:dem":500,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11604267,
+    "gn:latitude":47.56918,
+    "gn:longitude":9.12676,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Burg",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568889 (Weinfelden), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11604267: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11604267"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013606,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Burg",
     "wof:parent_id":404568889,
     "wof:placetype":"locality",

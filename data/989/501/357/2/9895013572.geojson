@@ -9,6 +9,19 @@
     "geom:bbox":"7.25618,46.4948,7.25618,46.4948",
     "geom:latitude":46.4948,
     "geom:longitude":7.25618,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"248",
+    "gn:asciiname":"Underbort",
+    "gn:country_code":"CH",
+    "gn:dem":1145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11465732,
+    "gn:latitude":46.4948,
+    "gn:longitude":7.25618,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Underbort",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567771 (Saanen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11465732: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11465732"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013572,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Underbort",
     "wof:parent_id":404567771,
     "wof:placetype":"locality",

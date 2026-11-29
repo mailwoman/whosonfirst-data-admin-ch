@@ -9,6 +9,19 @@
     "geom:bbox":"7.15202,46.47463,7.15202,46.47463",
     "geom:latitude":46.47463,
     "geom:longitude":7.15202,
+    "gn:admin1_code":"VD",
+    "gn:admin2_code":"2230",
+    "gn:asciiname":"Les Granges",
+    "gn:country_code":"CH",
+    "gn:dem":998,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11466846,
+    "gn:latitude":46.47463,
+    "gn:longitude":7.15202,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Les Granges",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567781 (Ch\u00e2teau-d'Oex), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11466846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11466846"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013580,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Les Granges",
     "wof:parent_id":404567781,
     "wof:placetype":"locality",

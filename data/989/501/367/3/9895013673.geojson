@@ -9,6 +9,19 @@
     "geom:bbox":"7.75051,46.00103,7.75051,46.00103",
     "geom:latitude":46.00103,
     "geom:longitude":7.75051,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2313",
+    "gn:asciiname":"Riffelalp",
+    "gn:country_code":"CH",
+    "gn:dem":2298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557655,
+    "gn:latitude":46.00103,
+    "gn:longitude":7.75051,
+    "gn:modification_date":"2023-08-30",
+    "gn:name":"Riffelalp",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567705 (Zermatt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557655"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013673,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Riffelalp",
     "wof:parent_id":404567705,
     "wof:placetype":"locality",

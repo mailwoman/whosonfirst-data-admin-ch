@@ -9,7 +9,20 @@
     "geom:bbox":"7.41028,46.28249,7.41028,46.28249",
     "geom:latitude":46.28249,
     "geom:longitude":7.41028,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2305",
+    "gn:asciiname":"Ayent",
+    "gn:country_code":"CH",
+    "gn:dem":1057,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2661655,
+    "gn:latitude":46.28249,
+    "gn:longitude":7.41028,
+    "gn:modification_date":"2013-02-27",
+    "gn:name":"Ayent",
     "gn:population":3243,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567953 (Ayent), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2661655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2661655"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013490,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Ayent",
     "wof:parent_id":404567953,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"8.86039,47.30064,8.86039,47.30064",
     "geom:latitude":47.30064,
     "geom:longitude":8.86039,
+    "gn:admin1_code":"ZH",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Sack",
+    "gn:country_code":"CH",
+    "gn:dem":694,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6292369,
+    "gn:latitude":47.30064,
+    "gn:longitude":8.86039,
+    "gn:modification_date":"2006-10-05",
+    "gn:name":"Sack",
     "gn:population":22,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568503 (Hinwil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6292369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6292369"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013508,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Sack",
     "wof:parent_id":404568503,
     "wof:placetype":"locality",

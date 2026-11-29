@@ -9,7 +9,20 @@
     "geom:bbox":"8.88842,47.27253,8.88842,47.27253",
     "geom:latitude":47.27253,
     "geom:longitude":8.88842,
+    "gn:admin1_code":"ZH",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Toebeli",
+    "gn:country_code":"CH",
+    "gn:dem":614,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6292054,
+    "gn:latitude":47.27253,
+    "gn:longitude":8.88842,
+    "gn:modification_date":"2006-10-05",
+    "gn:name":"T\u00f6beli",
     "gn:population":31,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569731 (D\u00fcrnten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6292054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6292054"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013504,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"T\u00f6beli",
     "wof:parent_id":404569731,
     "wof:placetype":"locality",

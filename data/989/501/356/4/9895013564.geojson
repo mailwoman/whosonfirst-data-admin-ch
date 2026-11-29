@@ -9,6 +9,19 @@
     "geom:bbox":"7.21552,46.07191,7.21552,46.07191",
     "geom:latitude":46.07191,
     "geom:longitude":7.21552,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2303",
+    "gn:asciiname":"Le Sapey",
+    "gn:country_code":"CH",
+    "gn:dem":969,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11218531,
+    "gn:latitude":46.07191,
+    "gn:longitude":7.21552,
+    "gn:modification_date":"2021-01-02",
+    "gn:name":"Le Sapey",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567697 (Bagnes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11218531: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11218531"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013564,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Le Sapey",
     "wof:parent_id":404567697,
     "wof:placetype":"locality",
