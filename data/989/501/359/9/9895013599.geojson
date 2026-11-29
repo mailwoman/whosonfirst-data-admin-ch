@@ -9,6 +9,19 @@
     "geom:bbox":"9.21755,47.39012,9.21755,47.39012",
     "geom:latitude":47.39012,
     "geom:longitude":9.21755,
+    "gn:admin1_code":"SG",
+    "gn:admin2_code":"1728",
+    "gn:asciiname":"Oberegg",
+    "gn:country_code":"CH",
+    "gn:dem":762,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11584408,
+    "gn:latitude":47.39012,
+    "gn:longitude":9.21755,
+    "gn:modification_date":"2017-07-27",
+    "gn:name":"Oberegg",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569453 (Flawil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11584408: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11584408"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013599,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Oberegg",
     "wof:parent_id":404569453,
     "wof:placetype":"locality",

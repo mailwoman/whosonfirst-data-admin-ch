@@ -9,6 +9,19 @@
     "geom:bbox":"6.14462,46.17228,6.14462,46.17228",
     "geom:latitude":46.17228,
     "geom:longitude":6.14462,
+    "gn:admin1_code":"GE",
+    "gn:admin2_code":"2500",
+    "gn:asciiname":"Pinchat",
+    "gn:country_code":"CH",
+    "gn:dem":421,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11048380,
+    "gn:latitude":46.17228,
+    "gn:longitude":6.14462,
+    "gn:modification_date":"2017-12-24",
+    "gn:name":"Pinchat",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328577 (Veyrier), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11048380: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11048380"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013536,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Pinchat",
     "wof:parent_id":404328577,
     "wof:placetype":"locality",

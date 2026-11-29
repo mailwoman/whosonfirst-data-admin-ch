@@ -9,6 +9,19 @@
     "geom:bbox":"8.34291,47.40672,8.34291,47.40672",
     "geom:latitude":47.40672,
     "geom:longitude":8.34291,
+    "gn:admin1_code":"AG",
+    "gn:admin2_code":"1902",
+    "gn:asciiname":"Sennhof",
+    "gn:country_code":"CH",
+    "gn:dem":665,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11771861,
+    "gn:latitude":47.40672,
+    "gn:longitude":8.34291,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Sennhof",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404571751 (Remetschwil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11771861: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11771861"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013646,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Sennhof",
     "wof:parent_id":404571751,
     "wof:placetype":"locality",

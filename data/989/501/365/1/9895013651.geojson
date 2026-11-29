@@ -9,6 +9,19 @@
     "geom:bbox":"9.07833,47.35924,9.07833,47.35924",
     "geom:latitude":47.35924,
     "geom:longitude":9.07833,
+    "gn:admin1_code":"SG",
+    "gn:admin2_code":"1727",
+    "gn:asciiname":"Platten",
+    "gn:country_code":"CH",
+    "gn:dem":606,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11773945,
+    "gn:latitude":47.35924,
+    "gn:longitude":9.07833,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Platten",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394254031 (B\u00fctschwil-Ganterschwil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11773945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11773945"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013651,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Platten",
     "wof:parent_id":1394254031,
     "wof:placetype":"locality",

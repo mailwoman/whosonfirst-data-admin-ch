@@ -9,6 +9,19 @@
     "geom:bbox":"9.54472,47.01,9.54472,47.01",
     "geom:latitude":47.01,
     "geom:longitude":9.54472,
+    "gn:admin1_code":"GR",
+    "gn:admin2_code":"1845",
+    "gn:asciiname":"Roefels",
+    "gn:country_code":"CH",
+    "gn:dem":624,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12042147,
+    "gn:latitude":47.01,
+    "gn:longitude":9.54472,
+    "gn:modification_date":"2019-05-10",
+    "gn:name":"R\u00f6fels",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568227 (Maienfeld), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042147"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013666,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"R\u00f6fels",
     "wof:parent_id":404568227,
     "wof:placetype":"locality",

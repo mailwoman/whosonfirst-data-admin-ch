@@ -9,6 +9,19 @@
     "geom:bbox":"8.78413,46.48464,8.78413,46.48464",
     "geom:latitude":46.48464,
     "geom:longitude":8.78413,
+    "gn:admin1_code":"TI",
+    "gn:admin2_code":"2103",
+    "gn:asciiname":"Polmengo",
+    "gn:country_code":"CH",
+    "gn:dem":760,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11219119,
+    "gn:latitude":46.48464,
+    "gn:longitude":8.78413,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Polmengo",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394254111 (Faido), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11219119: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11219119"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013565,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Polmengo",
     "wof:parent_id":1394254111,
     "wof:placetype":"locality",

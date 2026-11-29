@@ -9,6 +9,19 @@
     "geom:bbox":"9.52498,47.47057,9.52498,47.47057",
     "geom:latitude":47.47057,
     "geom:longitude":9.52498,
+    "gn:admin1_code":"SG",
+    "gn:admin2_code":"1722",
+    "gn:asciiname":"Wartensee",
+    "gn:country_code":"CH",
+    "gn:dem":556,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11745313,
+    "gn:latitude":47.47057,
+    "gn:longitude":9.52498,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Wartensee",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404570541 (Rorschacherberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11745313: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11745313"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013632,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Wartensee",
     "wof:parent_id":404570541,
     "wof:placetype":"locality",

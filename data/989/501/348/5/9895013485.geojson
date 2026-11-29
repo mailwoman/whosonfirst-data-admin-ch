@@ -9,7 +9,20 @@
     "geom:bbox":"7.80029,46.31196,7.80029,46.31196",
     "geom:latitude":46.31196,
     "geom:longitude":7.80029,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2309",
+    "gn:asciiname":"Raron",
+    "gn:country_code":"CH",
+    "gn:dem":644,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":2659098,
+    "gn:latitude":46.31196,
+    "gn:longitude":7.80029,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Raron",
     "gn:population":1944,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568275 (Raron), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2659098: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2659098"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013485,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Raron",
     "wof:parent_id":404568275,
     "wof:placetype":"locality",

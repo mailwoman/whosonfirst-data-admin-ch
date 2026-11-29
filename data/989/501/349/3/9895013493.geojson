@@ -9,7 +9,20 @@
     "geom:bbox":"8.50023,47.30087,8.50023,47.30087",
     "geom:latitude":47.30087,
     "geom:longitude":8.50023,
+    "gn:admin1_code":"ZH",
+    "gn:admin2_code":"101",
+    "gn:asciiname":"Tobel",
+    "gn:country_code":"CH",
+    "gn:dem":714,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6290636,
+    "gn:latitude":47.30087,
+    "gn:longitude":8.50023,
+    "gn:modification_date":"2006-10-05",
+    "gn:name":"Tobel",
     "gn:population":7,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569273 (Stallikon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6290636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6290636"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013493,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Tobel",
     "wof:parent_id":404569273,
     "wof:placetype":"locality",

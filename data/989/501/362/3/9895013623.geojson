@@ -9,6 +9,19 @@
     "geom:bbox":"8.34744,46.95754,8.34744,46.95754",
     "geom:latitude":46.95754,
     "geom:longitude":8.34744,
+    "gn:admin1_code":"NW",
+    "gn:admin2_code":"700",
+    "gn:asciiname":"Gotthardli",
+    "gn:country_code":"CH",
+    "gn:dem":512,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11719265,
+    "gn:latitude":46.95754,
+    "gn:longitude":8.34744,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Gotthardli",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328343 (Ennetmoos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11719265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11719265"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013623,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Gotthardli",
     "wof:parent_id":404328343,
     "wof:placetype":"locality",

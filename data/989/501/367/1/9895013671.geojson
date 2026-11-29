@@ -9,7 +9,21 @@
     "geom:bbox":"7.82667,47.00227,7.82667,47.00227",
     "geom:latitude":47.00227,
     "geom:longitude":7.82667,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"245",
+    "gn:asciiname":"Luederenalp",
+    "gn:country_code":"CH",
+    "gn:dem":1134,
+    "gn:elevation":1130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12232618,
+    "gn:latitude":47.00227,
+    "gn:longitude":7.82667,
+    "gn:modification_date":"2021-04-20",
+    "gn:name":"L\u00fcderenalp",
     "gn:population":10,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404567921 (Sumiswald), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12232618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12232618"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +77,7 @@
         }
     ],
     "wof:id":9895013671,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"L\u00fcderenalp",
     "wof:parent_id":404567921,
     "wof:placetype":"locality",

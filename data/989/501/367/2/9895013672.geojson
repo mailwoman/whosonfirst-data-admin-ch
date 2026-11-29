@@ -9,7 +9,21 @@
     "geom:bbox":"7.44743,46.26788,7.44743,46.26788",
     "geom:latitude":46.26788,
     "geom:longitude":7.44743,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2311",
+    "gn:asciiname":"Chelin",
+    "gn:country_code":"CH",
+    "gn:dem":757,
+    "gn:elevation":768,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12237754,
+    "gn:latitude":46.26788,
+    "gn:longitude":7.44743,
+    "gn:modification_date":"2023-03-30",
+    "gn:name":"Chelin",
     "gn:population":413,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569029 (Lens), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12237754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12237754"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +77,7 @@
         }
     ],
     "wof:id":9895013672,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Chelin",
     "wof:parent_id":404569029,
     "wof:placetype":"locality",

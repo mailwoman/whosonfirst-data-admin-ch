@@ -9,6 +9,19 @@
     "geom:bbox":"8.21964,47.50753,8.21964,47.50753",
     "geom:latitude":47.50753,
     "geom:longitude":8.21964,
+    "gn:admin1_code":"AG",
+    "gn:admin2_code":"1904",
+    "gn:asciiname":"Hinterrein",
+    "gn:country_code":"CH",
+    "gn:dem":394,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11745135,
+    "gn:latitude":47.50753,
+    "gn:longitude":8.21964,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Hinterrein",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404571623 (R\u00fcfenach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11745135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11745135"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013631,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Hinterrein",
     "wof:parent_id":404571623,
     "wof:placetype":"locality",

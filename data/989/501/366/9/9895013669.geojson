@@ -9,6 +9,19 @@
     "geom:bbox":"7.58488,46.94648,7.58488,46.94648",
     "geom:latitude":46.94648,
     "geom:longitude":7.58488,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"246",
+    "gn:asciiname":"Bangerten bei Worb",
+    "gn:country_code":"CH",
+    "gn:dem":793,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097110,
+    "gn:latitude":46.94648,
+    "gn:longitude":7.58488,
+    "gn:modification_date":"2019-10-29",
+    "gn:name":"Bangerten bei Worb",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568563 (Worb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097110"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013669,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Bangerten bei Worb",
     "wof:parent_id":404568563,
     "wof:placetype":"locality",

@@ -9,6 +9,20 @@
     "geom:bbox":"9.11921,46.33091,9.11921,46.33091",
     "geom:latitude":46.33091,
     "geom:longitude":9.11921,
+    "gn:admin1_code":"GR",
+    "gn:admin2_code":"1847",
+    "gn:asciiname":"Bodio",
+    "gn:country_code":"CH",
+    "gn:dem":946,
+    "gn:elevation":950,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7670080,
+    "gn:latitude":46.33091,
+    "gn:longitude":9.11921,
+    "gn:modification_date":"2017-07-27",
+    "gn:name":"Bodio",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394254093 (Calanca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7670080: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7670080"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +76,7 @@
         }
     ],
     "wof:id":9895013529,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Bodio",
     "wof:parent_id":1394254093,
     "wof:placetype":"locality",

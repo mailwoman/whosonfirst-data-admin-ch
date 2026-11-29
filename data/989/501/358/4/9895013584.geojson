@@ -9,6 +9,19 @@
     "geom:bbox":"6.71425,46.50443,6.71425,46.50443",
     "geom:latitude":46.50443,
     "geom:longitude":6.71425,
+    "gn:admin1_code":"VD",
+    "gn:admin2_code":"2226",
+    "gn:asciiname":"Jordillon",
+    "gn:country_code":"CH",
+    "gn:dem":658,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11467396,
+    "gn:latitude":46.50443,
+    "gn:longitude":6.71425,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Jordillon",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569837 (Bourg-en-Lavaux), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11467396: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11467396"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013584,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Jordillon",
     "wof:parent_id":404569837,
     "wof:placetype":"locality",

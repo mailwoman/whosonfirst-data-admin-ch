@@ -9,6 +9,19 @@
     "geom:bbox":"9.2956,47.32995,9.2956,47.32995",
     "geom:latitude":47.32995,
     "geom:longitude":9.2956,
+    "gn:admin1_code":"AR",
+    "gn:admin2_code":"1501",
+    "gn:asciiname":"Befang",
+    "gn:country_code":"CH",
+    "gn:dem":813,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11781793,
+    "gn:latitude":47.32995,
+    "gn:longitude":9.2956,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Befang",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328237 (Hundwil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11781793: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11781793"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013656,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Befang",
     "wof:parent_id":404328237,
     "wof:placetype":"locality",

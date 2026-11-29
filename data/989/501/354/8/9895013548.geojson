@@ -9,6 +9,19 @@
     "geom:bbox":"7.66195,46.32066,7.66195,46.32066",
     "geom:latitude":46.32066,
     "geom:longitude":7.66195,
+    "gn:admin1_code":"VS",
+    "gn:admin2_code":"2306",
+    "gn:asciiname":"Grechmatte",
+    "gn:country_code":"CH",
+    "gn:dem":1139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11216373,
+    "gn:latitude":46.32066,
+    "gn:longitude":7.66195,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Grechmatte",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569693 (Guttet-Feschel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11216373: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11216373"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013548,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Grechmatte",
     "wof:parent_id":404569693,
     "wof:placetype":"locality",

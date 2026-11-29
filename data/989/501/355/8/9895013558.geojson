@@ -9,6 +9,19 @@
     "geom:bbox":"6.0666,46.16184,6.0666,46.16184",
     "geom:latitude":46.16184,
     "geom:longitude":6.0666,
+    "gn:admin1_code":"GE",
+    "gn:admin2_code":"2500",
+    "gn:asciiname":"Chez Ferrand",
+    "gn:country_code":"CH",
+    "gn:dem":415,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11217998,
+    "gn:latitude":46.16184,
+    "gn:longitude":6.0666,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Chez Ferrand",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328367 (Bernex), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11217998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11217998"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013558,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Chez Ferrand",
     "wof:parent_id":404328367,
     "wof:placetype":"locality",

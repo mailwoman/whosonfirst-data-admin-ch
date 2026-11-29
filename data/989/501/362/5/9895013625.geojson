@@ -9,6 +9,19 @@
     "geom:bbox":"8.13831,47.53079,8.13831,47.53079",
     "geom:latitude":47.53079,
     "geom:longitude":8.13831,
+    "gn:admin1_code":"AG",
+    "gn:admin2_code":"1906",
+    "gn:asciiname":"Bueren",
+    "gn:country_code":"CH",
+    "gn:dem":424,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11730882,
+    "gn:latitude":47.53079,
+    "gn:longitude":8.13831,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"B\u00fcren",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404570099 (Gansingen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11730882: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11730882"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013625,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"B\u00fcren",
     "wof:parent_id":404570099,
     "wof:placetype":"locality",

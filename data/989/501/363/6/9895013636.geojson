@@ -9,6 +9,19 @@
     "geom:bbox":"9.50837,47.46796,9.50837,47.46796",
     "geom:latitude":47.46796,
     "geom:longitude":9.50837,
+    "gn:admin1_code":"SG",
+    "gn:admin2_code":"1722",
+    "gn:asciiname":"Hohriet",
+    "gn:country_code":"CH",
+    "gn:dem":554,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11763840,
+    "gn:latitude":47.46796,
+    "gn:longitude":9.50837,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Hohriet",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404570541 (Rorschacherberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11763840: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11763840"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013636,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Hohriet",
     "wof:parent_id":404570541,
     "wof:placetype":"locality",

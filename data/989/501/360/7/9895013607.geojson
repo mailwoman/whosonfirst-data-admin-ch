@@ -9,6 +9,19 @@
     "geom:bbox":"9.31746,47.56572,9.31746,47.56572",
     "geom:latitude":47.56572,
     "geom:longitude":9.31746,
+    "gn:admin1_code":"TG",
+    "gn:admin2_code":"2011",
+    "gn:asciiname":"Brueschwil",
+    "gn:country_code":"CH",
+    "gn:dem":450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11604294,
+    "gn:latitude":47.56572,
+    "gn:longitude":9.31746,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Br\u00fcschwil",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404570891 (Hefenhofen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11604294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11604294"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013607,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Br\u00fcschwil",
     "wof:parent_id":404570891,
     "wof:placetype":"locality",

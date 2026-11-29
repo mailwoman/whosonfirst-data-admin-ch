@@ -9,6 +9,19 @@
     "geom:bbox":"7.18857,46.74365,7.18857,46.74365",
     "geom:latitude":46.74365,
     "geom:longitude":7.18857,
+    "gn:admin1_code":"FR",
+    "gn:admin2_code":"1004",
+    "gn:asciiname":"Le Pafuet",
+    "gn:country_code":"CH",
+    "gn:dem":742,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11540782,
+    "gn:latitude":46.74365,
+    "gn:longitude":7.18857,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Le Pafuet",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568671 (Le Mouret), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11540782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11540782"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013593,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Le Pafuet",
     "wof:parent_id":404568671,
     "wof:placetype":"locality",

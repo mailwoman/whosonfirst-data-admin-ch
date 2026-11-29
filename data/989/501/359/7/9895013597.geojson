@@ -9,6 +9,19 @@
     "geom:bbox":"9.08485,47.02942,9.08485,47.02942",
     "geom:latitude":47.02942,
     "geom:longitude":9.08485,
+    "gn:admin1_code":"GL",
+    "gn:admin2_code":"800",
+    "gn:asciiname":"Matt",
+    "gn:country_code":"CH",
+    "gn:dem":492,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11579230,
+    "gn:latitude":47.02942,
+    "gn:longitude":9.08485,
+    "gn:modification_date":"2017-07-27",
+    "gn:name":"Matt",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404328119 (Glarus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11579230: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11579230"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013597,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Matt",
     "wof:parent_id":404328119,
     "wof:placetype":"locality",

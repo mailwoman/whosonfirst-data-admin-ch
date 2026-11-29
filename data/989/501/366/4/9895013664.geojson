@@ -9,7 +9,21 @@
     "geom:bbox":"8.79024,47.01141,8.79024,47.01141",
     "geom:latitude":47.01141,
     "geom:longitude":8.79024,
+    "gn:admin1_code":"SZ",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Seebli LWS",
+    "gn:country_code":"CH",
+    "gn:dem":1454,
+    "gn:elevation":1460,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11789824,
+    "gn:latitude":47.01141,
+    "gn:longitude":8.79024,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Seebli LWS",
     "gn:population":2,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404568213 (Oberiberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11789824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11789824"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +77,7 @@
         }
     ],
     "wof:id":9895013664,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Seebli LWS",
     "wof:parent_id":404568213,
     "wof:placetype":"locality",

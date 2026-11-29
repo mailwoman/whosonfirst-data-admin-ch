@@ -9,7 +9,20 @@
     "geom:bbox":"8.76851,47.2899,8.76851,47.2899",
     "geom:latitude":47.2899,
     "geom:longitude":8.76851,
+    "gn:admin1_code":"ZH",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Oberhof",
+    "gn:country_code":"CH",
+    "gn:dem":473,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6292280,
+    "gn:latitude":47.2899,
+    "gn:longitude":8.76851,
+    "gn:modification_date":"2006-10-05",
+    "gn:name":"Oberhof",
     "gn:population":6,
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404570091 (Gr\u00fcningen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6292280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6292280"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895013506,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Oberhof",
     "wof:parent_id":404570091,
     "wof:placetype":"locality",

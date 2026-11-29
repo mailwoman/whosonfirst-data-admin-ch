@@ -9,6 +9,19 @@
     "geom:bbox":"8.36609,47.23819,8.36609,47.23819",
     "geom:latitude":47.23819,
     "geom:longitude":8.36609,
+    "gn:admin1_code":"AG",
+    "gn:admin2_code":"1908",
+    "gn:asciiname":"Wallenschwil",
+    "gn:country_code":"CH",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695937,
+    "gn:latitude":47.23819,
+    "gn:longitude":8.36609,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Wallenschwil",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404569493 (Beinwil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695937"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013619,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Wallenschwil",
     "wof:parent_id":404569493,
     "wof:placetype":"locality",

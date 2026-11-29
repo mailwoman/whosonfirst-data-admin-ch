@@ -9,6 +9,19 @@
     "geom:bbox":"7.14167,47.09122,7.14167,47.09122",
     "geom:latitude":47.09122,
     "geom:longitude":7.14167,
+    "gn:admin1_code":"BE",
+    "gn:admin2_code":"242",
+    "gn:asciiname":"Schernelz",
+    "gn:country_code":"CH",
+    "gn:dem":565,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11649708,
+    "gn:latitude":47.09122,
+    "gn:longitude":7.14167,
+    "gn:modification_date":"2017-12-26",
+    "gn:name":"Schernelz",
+    "gn:timezone":"Europe/Zurich",
     "iso:country":"CH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 404573231 (Ligerz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11649708: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11649708"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895013610,
-    "wof:lastmodified":1795735059,
+    "wof:lastmodified":1795932416,
     "wof:name":"Schernelz",
     "wof:parent_id":404573231,
     "wof:placetype":"locality",
