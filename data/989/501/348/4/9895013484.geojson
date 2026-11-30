@@ -47,6 +47,10 @@
             "citation":"GeoNames row 2658645: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/2658645"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8506656101828: \"113f6762-94ff-448e-a8fb-3f4dde333344\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2658645
+        "gn:id":2658645,
+        "ovtr:id":"113f6762-94ff-448e-a8fb-3f4dde333344"
     },
     "wof:country":"CH",
     "wof:geomhash":"83c0be4b6c7c264088c3eb676e3f8319",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895013484,
-    "wof:lastmodified":1795932416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seewis im Pr\u00e4tigau",
     "wof:parent_id":404568011,
     "wof:placetype":"locality",

@@ -49,6 +49,10 @@
             "citation":"GeoNames row 12232618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12232618"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8140692242041: \"cc7afa1b-73fd-4d30-abe2-f04c5b7b9643\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12232618
+        "gn:id":12232618,
+        "ovtr:id":"cc7afa1b-73fd-4d30-abe2-f04c5b7b9643"
     },
     "wof:country":"CH",
     "wof:geomhash":"c1ce9702cabaa1a4871d6333359d0b91",
@@ -77,7 +82,7 @@
         }
     ],
     "wof:id":9895013671,
-    "wof:lastmodified":1795932416,
+    "wof:lastmodified":1796066469,
     "wof:name":"L\u00fcderenalp",
     "wof:parent_id":404567921,
     "wof:placetype":"locality",

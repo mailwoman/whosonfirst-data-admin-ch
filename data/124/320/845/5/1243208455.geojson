@@ -29,6 +29,12 @@
     "lbl:longitude":7.24544,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041891077247: \"b92f3713-486e-4226-bafc-3f48fba186a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":47.066954,
     "mps:longitude":7.246532,
     "mz:hierarchy_label":1,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11048330
+        "gn:id":11048330,
+        "ovtr:id":"b92f3713-486e-4226-bafc-3f48fba186a7"
     },
     "wof:coterminous":[
         404572135
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1243208455,
-    "wof:lastmodified":1582223277,
+    "wof:lastmodified":1796066469,
     "wof:name":"B\u00fchl b. Aarberg",
     "wof:parent_id":404572135,
     "wof:placetype":"locality",

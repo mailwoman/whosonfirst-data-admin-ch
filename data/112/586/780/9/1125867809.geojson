@@ -17,6 +17,12 @@
     "lbl:longitude":9.08078,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758811215270: \"883da48b-b045-4786-b243-a2512b8d890d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":46.168311,
     "mps:longitude":9.069925,
     "mz:hierarchy_label":1,
@@ -80,6 +86,7 @@
     "wof:concordances":{
         "gn:id":2658799,
         "gp:id":29336237,
+        "ovtr:id":"883da48b-b045-4786-b243-a2512b8d890d",
         "qs_pg:id":359438
     },
     "wof:country":"CH",
@@ -99,7 +106,7 @@
         }
     ],
     "wof:id":1125867809,
-    "wof:lastmodified":1582223165,
+    "wof:lastmodified":1796066469,
     "wof:name":"S. Antonio",
     "wof:parent_id":1394254063,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:latitude":47.527125,
     "lbl:longitude":7.59116,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1394289055 name=M\u00fcnchenstein: \"Neum\u00fcnchenstein is the northern quarter of the municipality M\u00fcnchenstein, not a district of the city of Basel.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":47.525174,
     "mps:longitude":7.592306,
     "mz:hierarchy_label":1,
@@ -203,12 +209,12 @@
     "src:lbl_centroid":"yerbashapes",
     "wd:wordcount":3302,
     "wof:belongsto":[
-        102191581,
-        404328241,
         85633051,
-        101748459,
-        102062895,
-        85682297
+        85682361,
+        102062971,
+        102191581,
+        404570515,
+        1394289055
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -225,20 +231,20 @@
         {
             "continent_id":102191581,
             "country_id":85633051,
-            "county_id":102062895,
-            "localadmin_id":404328241,
-            "locality_id":101748459,
+            "county_id":102062971,
+            "localadmin_id":404570515,
+            "locality_id":1394289055,
             "neighbourhood_id":85800335,
-            "region_id":85682297
+            "region_id":85682361
         }
     ],
     "wof:id":85800335,
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690865992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neumunchenstein",
-    "wof:parent_id":101748459,
+    "wof:parent_id":1394289055,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-ch",
     "wof:superseded_by":[],

@@ -30,6 +30,12 @@
     "lbl:longitude":7.32102,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371631742708: \"01ad77ca-3df9-46d9-8669-4cad44384d5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":47.049391,
     "mps:longitude":7.320946,
     "mz:hierarchy_label":1,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7670026
+        "gn:id":7670026,
+        "ovtr:id":"01ad77ca-3df9-46d9-8669-4cad44384d5a"
     },
     "wof:country":"CH",
     "wof:geom_alt":[
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1293725109,
-    "wof:lastmodified":1582222854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wiler b. Seedorf",
     "wof:parent_id":404568573,
     "wof:placetype":"locality",

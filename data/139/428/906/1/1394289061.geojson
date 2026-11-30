@@ -14,6 +14,12 @@
     "lbl:longitude":9.05541,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227020132474: \"a601db66-0bd3-4d50-9723-04ff281e88e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":47.536997,
     "mps:longitude":9.05541,
     "mz:hierarchy_label":1,
@@ -36,6 +42,9 @@
         102062955
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "ovtr:id":"a601db66-0bd3-4d50-9723-04ff281e88e1"
+    },
     "wof:country":"CH",
     "wof:geomhash":"3c5f1b14d22a32998b22bdd89ac335a2",
     "wof:hierarchy":[
@@ -49,7 +58,7 @@
         }
     ],
     "wof:id":1394289061,
-    "wof:lastmodified":1566640795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buch b. M\u00e4rwil",
     "wof:parent_id":404568969,
     "wof:placetype":"locality",

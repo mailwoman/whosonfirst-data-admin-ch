@@ -15,6 +15,12 @@
     "lbl:latitude":47.394946,
     "lbl:longitude":8.042605,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=404569797 name=Erlinsbach: \"Erlinsbach AG (wd:id Q65415) is its own municipality in the Aarau district, not a quarter of the town of Aarau, and the record's point sits in central Aarau 2.5 km east of the village.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":47.407045,
     "mps:longitude":8.013732,
     "mz:hierarchy_label":0,
@@ -174,12 +180,11 @@
     "src:population":"geonames",
     "wd:wordcount":937,
     "wof:belongsto":[
-        102191581,
-        404569227,
         85633051,
-        101854331,
+        85682329,
         102062989,
-        85682329
+        102191581,
+        404569797
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -200,8 +205,7 @@
             "continent_id":102191581,
             "country_id":85633051,
             "county_id":102062989,
-            "localadmin_id":404569227,
-            "locality_id":101854331,
+            "localadmin_id":404569797,
             "neighbourhood_id":85859517,
             "region_id":85682329
         }
@@ -210,9 +214,9 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690865983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Erlinsbach",
-    "wof:parent_id":101854331,
+    "wof:parent_id":404569797,
     "wof:placetype":"neighbourhood",
     "wof:population":3762,
     "wof:population_rank":4,

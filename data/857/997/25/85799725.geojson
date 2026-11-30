@@ -16,6 +16,12 @@
     "lbl:latitude":47.37497,
     "lbl:longitude":8.528064,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85799725 name=Z\u00fcrich language=ceb privateuse=preferred: \"The Cebuano preferred name of this district is the parent city's name, so a query for Z\u00fcrich can land on Aussersihl.\"",
+            "property":"name:ceb_x_preferred"
+        }
+    ],
     "mps:latitude":47.376034,
     "mps:longitude":8.522011,
     "mz:hierarchy_label":1,
@@ -28,9 +34,6 @@
     "mz:min_zoom":14.0,
     "mz:tier_locality":4,
     "mz:tier_metro":1,
-    "name:ceb_x_preferred":[
-        "Z\u00fcrich"
-    ],
     "name:cym_x_preferred":[
         "Aussersihl"
     ],
@@ -138,7 +141,7 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690865965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aussersihl",
     "wof:parent_id":101748463,
     "wof:placetype":"neighbourhood",

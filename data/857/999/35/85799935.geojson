@@ -18,6 +18,12 @@
     "lbl:latitude":46.521636,
     "lbl:longitude":6.54449,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=404570991 name=Ecublens: \"Denges is a small neighbouring village in the Morges district, while Ecublens belongs to the Ouest lausannois district and has its own localadmin 404570991 (population 12863).\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":46.5258,
     "mps:longitude":6.536718,
     "mz:hierarchy_label":0,
@@ -196,12 +202,11 @@
     "src:population":"geonames",
     "wd:wordcount":2724,
     "wof:belongsto":[
-        102191581,
-        404573277,
         85633051,
-        1125793749,
-        102062873,
-        85682325
+        85682325,
+        102062829,
+        102191581,
+        404570991
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -220,9 +225,8 @@
         {
             "continent_id":102191581,
             "country_id":85633051,
-            "county_id":102062873,
-            "localadmin_id":404573277,
-            "locality_id":1125793749,
+            "county_id":102062829,
+            "localadmin_id":404570991,
             "neighbourhood_id":85799935,
             "region_id":85682325
         }
@@ -231,9 +235,9 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690865965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ecublens",
-    "wof:parent_id":1125793749,
+    "wof:parent_id":404570991,
     "wof:placetype":"neighbourhood",
     "wof:population":10262,
     "wof:population_rank":6,

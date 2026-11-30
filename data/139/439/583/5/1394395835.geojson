@@ -17,6 +17,12 @@
     "lbl:latitude":47.55,
     "lbl:longitude":8.55,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=404570167 name=Freienstein-Teufen: \"Freienstein-Teufen (wd:id Q66964) is its own municipality in the B\u00fclach district, not a quarter of the town of B\u00fclach.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":15.0,
@@ -150,12 +156,11 @@
     "woe:name_adm1":"Kanton Z\u00fcrich",
     "woe:placetype":"Town",
     "wof:belongsto":[
-        102191581,
-        404568829,
         85633051,
-        101854385,
+        85682309,
         102063019,
-        85682309
+        102191581,
+        404570167
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -172,16 +177,15 @@
             "continent_id":102191581,
             "country_id":85633051,
             "county_id":102063019,
-            "localadmin_id":404568829,
-            "locality_id":101854385,
+            "localadmin_id":404570167,
             "neighbourhood_id":1394395835,
             "region_id":85682309
         }
     ],
     "wof:id":1394395835,
-    "wof:lastmodified":1690866068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Freienstein-Teufen",
-    "wof:parent_id":101854385,
+    "wof:parent_id":404570167,
     "wof:placetype":"neighbourhood",
     "wof:population":2305,
     "wof:population_rank":4,

@@ -15,6 +15,12 @@
     "lbl:longitude":6.143889,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101748445 name=Grisones language=spa privateuse=variant: \"Grisones is the Spanish name of the canton of Graub\u00fcnden, not of Geneva.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":46.208205,
     "mps:longitude":6.144849,
     "mz:hierarchy_label":1,
@@ -473,9 +479,6 @@
     "name:spa_x_preferred":[
         "Ginebra"
     ],
-    "name:spa_x_variant":[
-        "Grisones"
-    ],
     "name:sqi_x_preferred":[
         "Gjeneva"
     ],
@@ -761,7 +764,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690866084,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Gen\u00e8ve",
     "wof:parent_id":404328283,

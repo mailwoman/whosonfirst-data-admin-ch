@@ -15,6 +15,12 @@
     "lbl:latitude":46.898908,
     "lbl:longitude":7.472014,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1394289125 name=Kehrsatz: \"Kehrsatz (wd:id Q68274) is its own municipality south of Bern, and Englisberg is a village of the neighbouring municipality Wald.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":46.891372,
     "mps:longitude":7.47042,
     "mz:hierarchy_label":0,
@@ -180,12 +186,12 @@
     "src:population":"geonames",
     "wd:wordcount":2363,
     "wof:belongsto":[
-        102191581,
-        404569099,
         85633051,
-        1125896505,
+        85682381,
         102062861,
-        85682381
+        102191581,
+        404571493,
+        1394289125
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -206,8 +212,8 @@
             "continent_id":102191581,
             "country_id":85633051,
             "county_id":102062861,
-            "localadmin_id":404569099,
-            "locality_id":1125896505,
+            "localadmin_id":404571493,
+            "locality_id":1394289125,
             "neighbourhood_id":85800097,
             "region_id":85682381
         }
@@ -216,9 +222,9 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690865984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kehrsatz",
-    "wof:parent_id":1125896505,
+    "wof:parent_id":1394289125,
     "wof:placetype":"neighbourhood",
     "wof:population":3636,
     "wof:population_rank":4,

@@ -14,6 +14,12 @@
     "lbl:longitude":8.69294,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525261969992: \"f6e9e436-6d65-4120-b7cd-7da30b1a795d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":47.011065,
     "mps:longitude":8.69294,
     "mz:hierarchy_label":1,
@@ -36,6 +42,9 @@
         102062887
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "ovtr:id":"f6e9e436-6d65-4120-b7cd-7da30b1a795d"
+    },
     "wof:country":"CH",
     "wof:geomhash":"ffa0536198cd30876c4c48d9513e9b3c",
     "wof:hierarchy":[
@@ -49,7 +58,7 @@
         }
     ],
     "wof:id":1394298025,
-    "wof:lastmodified":1566640829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rickenbach b. Schwyz",
     "wof:parent_id":404567971,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":7.434741,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181881645438: \"6bcf9690-0c95-49c5-894d-03e1dc15b9a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":47.104513,
     "mps:longitude":7.434741,
     "mz:hierarchy_label":1,
@@ -36,6 +42,9 @@
         1394137095
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "ovtr:id":"6bcf9690-0c95-49c5-894d-03e1dc15b9a7"
+    },
     "wof:country":"CH",
     "wof:geomhash":"748f26e245d1ea4b1e912f4a933d742d",
     "wof:hierarchy":[
@@ -49,7 +58,7 @@
         }
     ],
     "wof:id":1394288087,
-    "wof:lastmodified":1566640807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balm b. Messen",
     "wof:parent_id":404328395,
     "wof:placetype":"locality",

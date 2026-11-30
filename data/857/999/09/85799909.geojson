@@ -14,6 +14,16 @@
     "lbl:latitude":47.536377,
     "lbl:longitude":7.608456,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85799909 name=\u062c\u0628\u0644 \u062f\u0631\u064a\u0633\u0628\u064a\u062a\u0632 language=arz privateuse=preferred: \"The Egyptian Arabic row reads Mount Dreispitz and the Chinese row reads Drei Peak: they and the Wikidata concordance belong to the Dreispitz mountain in the Bernese Alps, not to the Basel industrial quarter.\"",
+            "property":"name:arz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85799909 name=\u5fb7\u8cf4\u5cf0 language=zho privateuse=preferred: \"The Egyptian Arabic row reads Mount Dreispitz and the Chinese row reads Drei Peak: they and the Wikidata concordance belong to the Dreispitz mountain in the Bernese Alps, not to the Basel industrial quarter.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mps:latitude":47.538543,
     "mps:longitude":7.594084,
     "mz:hierarchy_label":1,
@@ -28,9 +38,6 @@
     "mz:tier_metro":30,
     "name:ara_x_preferred":[
         "\u062f\u0631\u064a\u0633\u0628\u064a\u062a\u0632"
-    ],
-    "name:arz_x_preferred":[
-        "\u062c\u0628\u0644 \u062f\u0631\u064a\u0633\u0628\u064a\u062a\u0632"
     ],
     "name:cat_x_preferred":[
         "Dreispitz"
@@ -67,9 +74,6 @@
     ],
     "name:swe_x_preferred":[
         "Dreispitz"
-    ],
-    "name:zho_x_preferred":[
-        "\u5fb7\u8cf4\u5cf0"
     ],
     "qs:gn_adm0_cc":"CH",
     "qs:gn_id":0,
@@ -135,7 +139,7 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690865966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dreispitz",
     "wof:parent_id":101748459,
     "wof:placetype":"neighbourhood",

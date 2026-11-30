@@ -14,6 +14,12 @@
     "lbl:latitude":47.502081,
     "lbl:longitude":7.617874,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=404570515 name=M\u00fcnchenstein: \"Arlesheim is the neighbouring municipality and only the name of the shared district; M\u00fcnchenstein has its own localadmin 404570515 under county Arlesheim.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":47.494988,
     "mps:longitude":7.623134,
     "mz:hierarchy_label":1,
@@ -209,12 +215,11 @@
     "src:population":"geonames",
     "wd:wordcount":3302,
     "wof:belongsto":[
-        102191581,
-        404570609,
         85633051,
-        1125800925,
+        85682361,
         102062971,
-        85682361
+        102191581,
+        404570515
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -234,8 +239,7 @@
             "continent_id":102191581,
             "country_id":85633051,
             "county_id":102062971,
-            "localadmin_id":404570609,
-            "locality_id":1125800925,
+            "localadmin_id":404570515,
             "neighbourhood_id":85800233,
             "region_id":85682361
         }
@@ -244,9 +248,9 @@
     "wof:lang":[
         "ger"
     ],
-    "wof:lastmodified":1690865996,
+    "wof:lastmodified":1796066469,
     "wof:name":"M\u00fcnchenstein",
-    "wof:parent_id":1125800925,
+    "wof:parent_id":404570515,
     "wof:placetype":"neighbourhood",
     "wof:population":11644,
     "wof:population_rank":6,
